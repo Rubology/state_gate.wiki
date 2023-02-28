@@ -11,3 +11,7 @@ Welcome to the state_gate wiki!
 - [Instance Methods](Instance-Methods-for-states)
 
 ## Understanding Transitions
+- [What is a Transition](What-is-a-Transition)
+- [Forcing a Transition Change][Forcing-a-State-Change]
+- [Class Methods](Class-Methods-for-Transitions)
+- [Instance Methods](instance-methods-for-transitions)
