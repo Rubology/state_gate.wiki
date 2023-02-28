@@ -1,4 +1,4 @@
-## states with unrestricted transitions:
+## ...with unrestricted transitions:
 When only states and no transitions are defined, then each state can transition to
 any other state without restriction. 
 
