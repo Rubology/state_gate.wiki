@@ -1,4 +1,4 @@
-## ...with a human display name:
+## states with a human display name:
 The value used for a state is frequently a shortened, more succinct, version of the
 status displayed to a user. The `human_name` option attaches a String phrase for
 an individual state. By default, each state's human name will be its titleized symbol name.
