@@ -1,5 +1,3 @@
-Welcome to the state_gate wiki!
-### Creating a StateGate
 This example creates a minimal state-gate on the `:status` attribute of the Post class,
 allowing any state to transition to any other state without restriction.
 
