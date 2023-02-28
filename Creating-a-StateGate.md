@@ -4,7 +4,7 @@
 
 ## Step 2:
 
-- create the state-### ### gate on the required attribute, defining the individual states and allowed transactions.
+- create the state-gate on the required attribute, defining the individual states and allowed transactions.
 
 
 ## Simple Example
