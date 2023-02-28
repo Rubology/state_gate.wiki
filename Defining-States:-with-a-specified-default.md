@@ -1,4 +1,4 @@
-## ...with a default state
+## ...with a default state:
 By default, the status of a new instance is set to the first defined state.
 This can be changed with the `default` option.
 
