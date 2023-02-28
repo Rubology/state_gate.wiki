@@ -11,9 +11,11 @@ Welcome to the state_gate wiki!
 - [Class Methods](class-methods-for-states)
 - [Instance Methods](instance-methods-for-states)
 
-## Transitions
+## transitions:
 - [What is a Transition](what-is-a-transition)
 - [Unrestricted Transitions](unrestricted-transitions)
 - [Forcing a Transition Change](forcing-a-state-change)
+- [Sequential Transitions](sequential-transitions)
 - [Class Methods](class-methods-for-transitions)
 - [Instance Methods](instance-methods-for-transitions)
+
