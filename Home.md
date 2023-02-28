@@ -3,7 +3,7 @@ Welcome to the state_gate wiki!
 ## creation:
 - [Creating a StateGate](creating-a-gtategate)
 
-## defining states:
+## states:
 - [Unrestricted Transitions](unrestricted-transitions)
 - [Forcing a State Change](forcing-a-state-change)
 - [Specifying a Default State](specifying-a-default-state)
@@ -11,7 +11,7 @@ Welcome to the state_gate wiki!
 - [Class Methods](class-methods-for-states)
 - [Instance Methods](instance-methods-for-states)
 
-## Understanding Transitions
+## Transitions
 - [What is a Transition](what-is-a-transition)
 - [Unrestricted Transitions](unrestricted-transitions)
 - [Forcing a Transition Change](forcing-a-state-change)
