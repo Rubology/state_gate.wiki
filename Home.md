@@ -7,7 +7,7 @@ Welcome to the state_gate wiki!
 - [Unrestricted Transitions](Unrestricted-Transitions)
 - [Specifying a Default State](Specifying-a-Default-State)
 - [Specifying a Human Display Name](Specifying-a-Human-Display-Name)
-- [Class Methods](Class-Methods-for_states)
-- [Instance Methods](Instance_Methods-for_states
+- [Class Methods](Class-Methods-for-states)
+- [Instance Methods](Instance-Methods-for-states)
 
 ## Understanding Transitions
