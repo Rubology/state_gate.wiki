@@ -25,6 +25,9 @@ Welcome to the state_gate wiki!
 ## namespacing:
 [Namespace with Prefix & Suffix](namespace-with-prefix-&-suffix)
 
+## RSpec:
+[Testing with RSpec](testing-with-rspec)
+
 ## misc:
 - [Method Return Values](method-return-values)
 - [Working with Abstract Classes](working-with-abstract-classes)
