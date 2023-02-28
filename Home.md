@@ -19,3 +19,9 @@ Welcome to the state_gate wiki!
 - [Class Methods](class-methods-for-transitions)
 - [Instance Methods](instance-methods-for-transitions)
 
+## scopes:
+- [Scopes](scopes)
+
+## namespacing:
+[Namespacing to Avoid Conflicts](namespacing-to-avoid-conflicts)
+
