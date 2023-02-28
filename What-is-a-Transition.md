@@ -1,4 +1,3 @@
-## ...what they are:
 Changing from one state to another is called a transition. The `transitions_to`
 option limits which other states each individual state may transition to.
 
