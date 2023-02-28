@@ -1,13 +1,13 @@
-## Step 1:
+## step 1:
 
 - `include StateGate` within the model class.
 
-## Step 2:
+## step 2:
 
 - create the state-gate on the required attribute, defining the individual states and allowed transactions.
 
 
-## Simple Example
+## simple example:
 This example creates a minimal state-gate on the `:status` attribute of the Post class,
 allowing any state to transition to any other state without restriction.
 
@@ -28,7 +28,7 @@ Post.new.status  #=> 'draft'
 ```
 
 
-## A Complex Example
+## complex example:
 This example creates a complex state-gate with a prefix, a suffix, no scopes and one-way, looping, sequential transitions.
 
 ```
