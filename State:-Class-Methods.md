@@ -1,4 +1,4 @@
-## class methods
+## class methods:
 - **#attrs**
   - Returns an Array of the Symbol names for each state, in the order each state was defined.
 - **#human_attrs**
@@ -13,7 +13,7 @@
     `:sorted` will re-order them alphabetically by human name.
 
 
-## example
+## example:
 ```ruby
 class Post < ActiveRecord::Base
   include StateGate
