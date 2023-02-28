@@ -1,8 +1,10 @@
+## ...with unrestricted transitions:
 When only states and no transitions are defined, then each state can transition to
-any other state without restriction.
+any other state without restriction. 
 
-In this way, it works like an improved eNum.
+With unrestricted transitions, it behaves like an improved eNum.
 
+## example:
 ```ruby
 class Post < ActiveRecord::Base
   include StateGate
