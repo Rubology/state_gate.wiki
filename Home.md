@@ -23,5 +23,5 @@ Welcome to the state_gate wiki!
 - [Scopes](scopes)
 
 ## namespacing:
-[Namespacing to Avoid Conflicts](namespacing-to-avoid-conflicts)
+[Namespace with Prefix & Suffix](namespace-with-prefix-&-suffix)
 
