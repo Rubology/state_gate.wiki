@@ -31,8 +31,35 @@ Post.new.status  #=> 'draft'
 ```
 
 
-## complex example:
-This example creates a complex state-gate with a prefix, a suffix, no scopes and one-way, looping, sequential transitions.
+## transition example:
+This example creates a basic state-gate on the `:status` attribute of the Post class,
+defining the allowed transitions between states.
+
+```
+class Post < ActiveRecord::Base
+  include StateGate
+
+  state_gate :status do
+    state :draft,     transitions_to: :pending
+    state :pending,   transitions_to: [:published, :draft]
+    state :published, transitions_to: :archived
+    state :archived
+  end
+end
+
+post = Post.new
+post.status                 #=> 'draft'
+post.status = :pending      #=> 'pending'
+post.status = :draft        #=> 'draft'
+post.status = :pending      #=> 'pending'
+post.status = :published    #=> 'published'
+post.status = 'archived'    #=> 'archived'
+post.status = :published    #=> <ArgumentError>
+```
+
+
+## sequential example:
+This example creates a more complex state-gate with a prefix, a suffix, no scopes and one-way, looping, sequential transitions.
 
 ```
 class UKTrafficLight < ActiveRecord::Base
