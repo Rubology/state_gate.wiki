@@ -1,9 +1,9 @@
 Welcome to the state_gate wiki!
 
-## creation:
+## Creation:
 - [Creating a StateGate](creating-a-gtategate)
 
-## states:
+## States:
 - [Unrestricted Transitions](unrestricted-transitions)
 - [Forcing a State Change](forcing-a-state-change)
 - [Specifying a Default State](specifying-a-default-state)
@@ -11,7 +11,7 @@ Welcome to the state_gate wiki!
 - [Class Methods](class-methods-for-states)
 - [Instance Methods](instance-methods-for-states)
 
-## transitions:
+## Transitions:
 - [What is a Transition](what-is-a-transition)
 - [Unrestricted Transitions](unrestricted-transitions)
 - [Forcing a Transition Change](forcing-a-state-change)
@@ -19,16 +19,16 @@ Welcome to the state_gate wiki!
 - [Class Methods](class-methods-for-transitions)
 - [Instance Methods](instance-methods-for-transitions)
 
-## scopes:
+## Scopes:
 - [Scopes](scopes)
 
-## namespacing:
+## Namespacing:
 [Namespace with Prefix & Suffix](namespace-with-prefix-&-suffix)
 
 ## RSpec:
 [Testing with RSpec](testing-with-rspec)
 
-## misc:
+## Misc:
 - [Method Return Values](method-return-values)
 - [Working with Abstract Classes](working-with-abstract-classes)
 
