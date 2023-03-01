@@ -1,7 +1,7 @@
 Welcome to the state_gate wiki!
 
 ## Creation:
-- [Creating a StateGate](creating-a-gtategate)
+- [Creating a StateGate](creating-a-stategate)
 
 ## States:
 - [Unrestricted Transitions](unrestricted-transitions)
