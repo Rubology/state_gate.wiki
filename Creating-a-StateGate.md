@@ -4,7 +4,10 @@
 
 ## step 2:
 
-- create the state-gate on the required attribute, defining the individual states and allowed transactions.
+- create the state-gate on the `String` attribute
+
+## step 3:
+- pass a block defining the individual states with their allowed transitions.
 
 
 ## simple example:
