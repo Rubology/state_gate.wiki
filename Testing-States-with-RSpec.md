@@ -1,6 +1,14 @@
 ## testing states:
 
-Rspec matcher `have_states` tests the defined states for a given attribute.
+### require the helper
+Include the RSpec test helpers:
+
+```ruby
+require 'state_gate/rspec'
+```
+
+### test the states
+The RSpec matcher `have_states` tests the defined states for a given attribute.
 
 
 > With the follow configuration...
