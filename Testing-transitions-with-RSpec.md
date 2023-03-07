@@ -20,9 +20,9 @@ class Post < ActiveRecord::Base
   include StateGate
 
   state_gate :status do
-    state :draft
-    state :pending
-    state :published
+    state :draft,     transitions_to: :pending
+    state :pending,   transitions_to: [:draft, :published]
+    state :published, transitions-to: :archived
     state :archived
 
     make_sequential
@@ -36,14 +36,14 @@ end
 expect(Post).to allow_transitions_on(:status).from(:draft).to(:pending)
 #=> success
 
-expect(Post).to allow_transitions_on(:status).from(:pending).to(:draft, :Published)
+expect(Post).to allow_transitions_on(:status).from(:pending).to(:draft, :published)
 #=> success
 ```
 
 > ...it fails with a missing transition.
 
 ```ruby
-expect(Post).to allow_transitions_on(:status).from(:pending).to(:Published)
+expect(Post).to allow_transitions_on(:status).from(:pending).to(:published)
 #=> fails: ':pending is allowed to transition from :pending to :draft.'
 ```
 
