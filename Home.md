@@ -26,8 +26,8 @@ Welcome to the state_gate wiki!
 [Namespace with Prefix & Suffix](namespace-with-prefix-&-suffix)
 
 ## RSpec:
-[Testing with RSpec](testing-with-rspec)
-[Testing Transitions(Testing-transitions-with-RSpec)
+- [Testing States RSpec](testing-states-with-rspec)
+- [Testing Transitions(Testing-transitions-with-RSpec)
 
 ## Misc:
 - [Method Return Values](method-return-values)
