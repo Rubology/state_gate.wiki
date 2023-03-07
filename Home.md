@@ -27,6 +27,7 @@ Welcome to the state_gate wiki!
 
 ## RSpec:
 [Testing with RSpec](testing-with-rspec)
+[Testing Transitions(Testing-transitions-with-RSpec)
 
 ## Misc:
 - [Method Return Values](method-return-values)
