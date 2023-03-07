@@ -1,6 +1,15 @@
 ## testing transitions:
 
-RSpec matcher `allow_transitions_on` tests the transitions for a given
+### require the helper
+Include the RSpec test helpers:
+
+```ruby
+require 'state_gate/rspec'
+```
+
+### test the transitions
+
+The RSpec matcher `allow_transitions_on` tests the transitions for a given
 attribute state.
 
 
