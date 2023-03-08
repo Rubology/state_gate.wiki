@@ -35,7 +35,7 @@ Post.new.status  #=> 'draft'
 This example creates a basic state-gate on the `:status` attribute of the Post class,
 defining the allowed transitions between states.
 
-```
+```ruby
 class Post < ActiveRecord::Base
   include StateGate
 
@@ -61,7 +61,7 @@ post.status = :published    #=> <ArgumentError>
 ## sequential example:
 This example creates a more complex state-gate with a prefix, a suffix, no scopes and one-way, looping, sequential transitions.
 
-```
+```ruby
 class UKTrafficLight < ActiveRecord::Base
   include StateGate
 
