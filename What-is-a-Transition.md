@@ -1,11 +1,7 @@
 Changing from one state to another is called a transition. The `transitions_to`
 option limits which other states each individual state may transition to.
 
-A state can can transition to:
-
-- another single state
-- one of many states
-- no state at all
+A state can can transition to another single state, one of many states, or not transition at all
 
 If an invalid state is requested, then an `ArgumentError` is raised.
 
