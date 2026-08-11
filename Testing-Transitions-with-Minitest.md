@@ -62,3 +62,10 @@ assert_allows_transitions Post, :status, from: :draft, to: :dummy
 assert_allows_transitions Post, :dummy, from: :pending, to: :draft
 #=> fails: 'no state_gate is defined for #dummy.'
 ```
+
+> ...refuting it passes with an invalid state.
+
+```ruby
+refute_allows_transitions Post, :status, from: :draft, to: :archived
+#=> success
+```
